@@ -1,5 +1,5 @@
  Large-Scale AI Applications in Project Management
----
+
 This contains a research report prepared by "Team 25" for Excelerate on the use of Artificial Intelligence (AI) in "Large-Scale Project Management".  
 The report explores how AI is transforming project planning, risk management, resource allocation, task automation, and future forecasting.
 
